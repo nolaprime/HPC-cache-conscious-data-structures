@@ -1,0 +1,24 @@
+==============================================================================
+DEMO 1: LinkedList (pointer-chasing) vs. ContiguousArray (array-backed)
+==============================================================================
+[linked-vs-array] n=    1,000  traverse: linked=   0.079 ms  array=   0.032 ms  speedup= 2.47x
+[linked-vs-array] n=   10,000  traverse: linked=   0.317 ms  array=   0.285 ms  speedup= 1.11x
+[linked-vs-array] n=  100,000  traverse: linked=   3.390 ms  array=   2.991 ms  speedup= 1.13x
+[linked-vs-array] n=  500,000  traverse: linked=  20.117 ms  array=  17.036 ms  speedup= 1.18x
+[linked-vs-array] n=1,000,000  traverse: linked=  39.425 ms  array=  33.362 ms  speedup= 1.18x
+wrote /home/claude/hpc_assignment/project/results/linked_vs_array_results.csv
+wrote /home/claude/hpc_assignment/project/results/chart_linked_vs_array_traversal.png
+
+==============================================================================
+DEMO 2: Array-of-Structures (AoS) vs. Structure-of-Arrays (SoA)
+==============================================================================
+[AoS-vs-SoA]      n=    1,000  AoS=   0.130 ms  SoA=   0.111 ms  speedup=   1.2x
+[AoS-vs-SoA]      n=   10,000  AoS=   1.170 ms  SoA=   0.175 ms  speedup=   6.7x
+[AoS-vs-SoA]      n=  100,000  AoS=  11.187 ms  SoA=   0.978 ms  speedup=  11.4x
+[AoS-vs-SoA]      n=  500,000  AoS=  55.311 ms  SoA=   4.607 ms  speedup=  12.0x
+[AoS-vs-SoA]      n=1,000,000  AoS= 112.871 ms  SoA=   9.708 ms  speedup=  11.6x
+wrote /home/claude/hpc_assignment/project/results/aos_vs_soa_results.csv
+wrote /home/claude/hpc_assignment/project/results/chart_aos_vs_soa.png
+wrote /home/claude/hpc_assignment/project/results/chart_speedup_summary.png
+
+Done. Results written to: /home/claude/hpc_assignment/project/results
